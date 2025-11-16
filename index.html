@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Accueil — Mon portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" class="logo">Mon portfolio</a>
+      </div>
+
+      <nav id="mainNav" class="nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="apropos.html" class="nav-link">À propos</a>
+        <a href="competences.html" class="nav-link">Compétences</a>
+        <a href="projets.html" class="nav-link">Projets</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="controls">
+        <button id="themeToggle" class="icon-btn" aria-label="Changer le thème">🌙</button>
+        <button id="menuBtn" class="icon-btn mobile-only" aria-label="Ouvrir le menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero animate">
+      <h1>Bienvenue ! Je suis Wislin Prévil.</h1>
+      <p class="lead">Étudiant en développement web. Je crée des interfaces claires, accessibles et responsives.</p>
+      <div class="hero-actions">
+        <a href="projets.html" class="btn">Voir mes projets</a>
+        <a href="apropos.html" class="btn ghost">En savoir plus</a>
+      </div>
+    </section>
+
+    <section class="cards-grid">
+      <article class="card animate">
+        <h3>Compétences</h3>
+        <p>HTML, CSS, JavaScript, notions de Git et déploiement.</p>
+        <a href="competences.html" class="small-link">Voir →</a>
+      </article>
+
+      <article class="card animate">
+        <h3>Projets</h3>
+        <p>Portfolio, mini-formulaire, mises en page responsives.</p>
+        <a href="projets.html" class="small-link">Voir →</a>
+      </article>
+
+      <article class="card animate">
+        <h3>Contact</h3>
+        <p>Formulaire de contact fonctionnel avec validation simple.</p>
+        <a href="contact.html" class="small-link">Contacter →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span>— Wislin Prévil</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
